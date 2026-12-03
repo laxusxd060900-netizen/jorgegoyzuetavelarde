@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorge Goyzueta Velarde | Perfil Académico y Profesional</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: #eef3f9;
+      color: #0b245b;
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #061b4b 0%, #0b3285 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 55px 20px;
+      margin-bottom: 35px;
+      box-shadow: 0 4px 15px rgba(6, 27, 75, 0.15);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #cbd8f5;
+      font-weight: 400;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto 60px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      border-left: 5px solid #082567;
+      padding: 32px 38px;
+      margin-bottom: 26px;
+      box-shadow: 0 4px 14px rgba(8, 37, 103, 0.06);
+    }
+
+    .card h2 {
+      color: #082567;
+      font-size: 1.35rem;
+      margin-bottom: 16px;
+      font-weight: 700;
+      border-bottom: 1px solid #e6ecf5;
+      padding-bottom: 10px;
+    }
+
+    .card p {
+      color: #1e3a7a;
+      font-size: 0.98rem;
+      text-align: justify;
+    }
+
+    .card strong {
+      color: #082567;
+      font-weight: 700;
+    }
+
+    .btn-principal {
+      display: inline-block;
+      margin-top: 18px;
+      background-color: #082567;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-principal:hover {
+      background-color: #0f3d9e;
+      transform: translateY(-1px);
+    }
+
+    /* Grilla limpia para cursos */
+    .grid-cursos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      list-style: none;
+    }
+
+    .grid-cursos li {
+      background-color: #f6f9fd;
+      border: 1px solid #dce6f5;
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 0.93rem;
+      color: #0b245b;
+      font-weight: 500;
+    }
+
+    .grid-cursos li span {
+      display: block;
+      font-size: 0.8rem;
+      color: #546e9c;
+      margin-top: 2px;
+    }
+
+    /* Lista de docentes */
+    .lista-docentes {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+    }
+
+    .lista-docentes li a {
+      display: block;
+      padding: 10px 14px;
+      background-color: #f8faff;
+      border-radius: 8px;
+      border: 1px solid #e1e9f8;
+      color: #0056d2;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: all 0.2s ease;
+    }
+
+    .lista-docentes li a:hover {
+      background-color: #082567;
+      color: #ffffff;
+      border-color: #082567;
+    }
+
+    /* Directorio de compañeros */
+    .grid-companeros {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    .grid-companeros li a {
+      display: block;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      color: #1e3a7a;
+      text-decoration: none;
+      background-color: #f9fbfe;
+      border-radius: 6px;
+      border: 1px solid #e4ebf5;
+      transition: all 0.15s ease;
+    }
+
+    .grid-companeros li a:hover {
+      background-color: #e6effc;
+      color: #0044b3;
+      border-color: #b8cff2;
+    }
+
+    .grid-companeros li span.sin-link {
+      display: block;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      color: #6b7c9c;
+      background-color: #f4f6fa;
+      border-radius: 6px;
+      border: 1px solid #e4ebf5;
+    }
+
+    footer {
+      text-align: center;
+      color: #5b729c;
+      font-size: 0.85rem;
+      padding-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Jorge Goyzueta Velarde</h1>
+    <p>Estudiante Universitario en la UCSP | Arequipa, Perú</p>
+  </header>
+
+  <main>
+    <!-- Tarjeta 1: Biografía + Enlace Netlify -->
+    <section class="card">
+      <h2>Acerca de mí</h2>
+      <p>
+        Hola, soy <strong>Jorge Goyzueta Velarde</strong>, tengo 24 años y vivo de manera independiente en Arequipa, Perú. 
+        Actualmente curso mis estudios superiores en la <strong>Universidad Católica San Pablo (UCSP)</strong> y complemento 
+        mi formación académica trabajando en <strong>Sandder</strong>, una empresa dedicada al rubro del calzado. 
+        En mi tiempo libre disfruto mucho del fútbol y me apasiona mantenerme actualizado viendo contenido sobre 
+        <strong>tecnología e innovación</strong>.
+      </p>
+      <a href="https://jorgegoyzuetavelarde-beignet-aa4835.netlify.app/" target="_blank" class="btn-principal">
+        Visitar mi otro sitio web (Netlify)
+      </a>
+    </section>
+
+    <!-- Tarjeta 2: Cursos -->
+    <section class="card">
+      <h2>Cursos Actuales</h2>
+      <ul class="grid-cursos">
+        <li>Cálculo en Una Variable <span>Matemática (ADM3-4)</span></li>
+        <li>Estadística y Probabilidades <span>Matemática (ADM4-2)</span></li>
+        <li>Estrategia Comercial <span>Marketing (ADM5-2)</span></li>
+        <li>Introducción a Computación <span>Fundamentos de Computación (CCOMP1-1)</span></li>
+        <li>Moral <span>Filosofía (ADM5-10)</span></li>
+        <li>Startups I <span>Emprendimiento (ADM5-1)</span></li>
+        <li>Taller de Metodología de la Investigación <span>Investigación (TMDLI1-1)</span></li>
+      </ul>
+    </section>
+
+    <!-- Tarjeta 3: Perfiles de mis docentes -->
+    <section class="card">
+      <h2>Perfiles de mis Docentes</h2>
+      <ul class="lista-docentes">
+        <li><a href="https://www.linkedin.com/in/maribel-marianela-8453a61a7?originalSubdomain=pe" target="_blank">Maribel Marianela</a></li>
+        <li><a href="https://peru.misprofesores.com/profesores/Daniel-Huanca-Mosaja_14408" target="_blank">Daniel Huanca Mosaja</a></li>
+        <li><a href="https://www.linkedin.com/in/joseph-zea-castillo-37065b264?originalSubdomain=pe" target="_blank">Joseph Zea Castillo</a></li>
+        <li><a href="https://www.linkedin.com/in/ecuadros/" target="_blank">Ernesto Cuadros Vargas</a></li>
+        <li><a href="https://www.linkedin.com/in/maria-belen-bocchio-linares-96846035/" target="_blank">María Belén Bocchio Linares</a></li>
+      </ul>
+    </section>
+
+    <!-- Tarjeta 4: Compañeros de Clase -->
+    <section class="card">
+      <h2>Directorio de Compañeros</h2>
+      <ul class="grid-companeros">
+        <li><a href="https://jorgegoyzuetavelarde-beignet-aa4835.netlify.app/" target="_blank"><strong>Jorge Goyzueta Velarde (Netlify)</strong></a></li>
+        <li><a href="https://emelyanccari-ops.github.io" target="_blank">Emely Mirella Anccari Lopez</a></li>
+        <li><a href="https://dominickapfata-sudo.github.io/dominickrayapfatallaique.github.io/" target="_blank">Dominick Ray Apfata Llaique</a></li>
+        <li><a href="https://rafaelchirinosaspauza.github.io/sitio-web-sobre-mi-/" target="_blank">Rafael Chirinos</a></li>
+        <li><a href="https://zafiroquispe-wq.github.io/" target="_blank">Zafiro Shantal Quispe Alache</a></li>
+        <li><a href="https://nayeliayta-dev.github.io/" target="_blank">Nayeli Alexandra Ayta Asqui</a></li>
+        <li><a href="https://bre-pilar.github.io/Breshia-del-pilar-peralta-mamani/" target="_blank">Breshia del Pilar Peralta Mamani</a></li>
+        <li><a href="https://roachsanders.github.io/Gerald-Raphael-Vilca-Ramirez/" target="_blank">Gerald Raphael Vilca Ramirez</a></li>
+        <li><a href="https://alexiacayo19.github.io" target="_blank">Alexia Alisson Cayo Ccasa</a></li>
+        <li><a href="https://nayeliordonez.github.io/Nayeli-Ordonez-Asto/" target="_blank">Nayeli Yadira Ordoñez Asto</a></li>
+        <li><a href="https://polarberto.github.io/EDGAR-SEBASTIAN-CALLE-TORRES/" target="_blank">Edgar Sebastian Calle Torres</a></li>
+        <li><a href="https://francoabdielsalinasrondon.github.io" target="_blank">Franco Abdiel Salinas Rondon</a></li>
+        <li><a href="https://carlosfabianhuarachihumora.github.io" target="_blank">Carlos Fabian Huarachi Humora</a></li>
+        <li><span class="sin-link">Génesis Xiomara Mollocondo Kana</span></li>
+        <li><a href="https://chiaraticona-source.github.io/chiara-ticona.github.io/" target="_blank">Chiara Valentina Ticona Chata</a></li>
+        <li><a href="https://sebasochoa.github.io" target="_blank">Sebastian Andre Ochoa Ortiz</a></li>
+        <li><a href="https://fernandagzcj.github.io/fernandagabrielazunigacamacho.github.io/" target="_blank">Fernanda Zuñiga</a></li>
+        <li><a href="https://andrea-yadhira-portafolio.vercel.app/" target="_blank">Andrea Yadhira Paredes Meza</a></li>
+        <li><a href="https://francoluisurcapazavalencia.github.io/" target="_blank">Franco Urcapaza Valencia</a></li>
+        <li><a href="https://omarpalomino-max.github.io/mi-primera-pagina-web/" target="_blank">Omar Geancarlo Palomino Molina</a></li>
+        <li><a href="https://diegogarciaaguilar.github.io/pagina/" target="_blank">Diego Garcia Aguilar</a></li>
+        <li><a href="https://francocarlooss.github.io/francocarlooss.github.io/" target="_blank">Franco Carlos</a></li>
+        <li><a href="https://jorgealvarezbenavente.github.io/Jorge-Enrique-Alvarez-Benavente/" target="_blank">Jorge Alvarez Benavente</a></li>
+        <li><a href="https://mako20026.github.io/Ismael-Anderson-Villanueva-Apaza/" target="_blank">Ismael Anderson Villanueva Apaza</a></li>
+        <li><a href="https://michaelcadena-lp.github.io" target="_blank">Michael Fabian Cadena Candua</a></li>
+        <li><a href="https://luis-felipe-sandoval-charca.vercel.app/" target="_blank">Luis Felipe Sandoval Charca</a></li>
+        <li><a href="https://ricardoquispearambulo.github.io/sitio-web-sobre-mi/" target="_blank">Ricardo Fabio Quispe Arámbulo</a></li>
+        <li><a href="https://l-alx-l.github.io/TFCienciasdelaComputacion.github.io/" target="_blank">Alexis Joel Ramos Choque</a></li>
+        <li><a href="https://alejandrojoseben.github.io/alejandro-benavides/" target="_blank">Alejandro José Benavides Valdez</a></li>
+        <li><a href="https://karolroque.github.io/" target="_blank">Karol Imasumac Roque Ramos</a></li>
+        <li><a href="https://carldebb.github.io" target="_blank">Carlos Francisco Huamani Quisocala</a></li>
+        <li><a href="https://xiomaramamanihuamani-dot.github.io/pagina-web/" target="_blank">Xiomara Ganelly Mamani Huamani</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Jorge Goyzueta Velarde — Universidad Católica San Pablo</p>
+  </footer>
+
+</body>
+</html>
